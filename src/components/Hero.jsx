@@ -53,9 +53,9 @@ const Hero = () => {
             <Sparkles size={14} /> Available for New Opportunities
           </div>
           
-          <h1 className="text-6xl md:text-8xl font-black tracking-tighter mb-8 leading-[0.9]">
+          <h1 className="text-4xl sm:text-6xl md:text-8xl font-black tracking-tighter mb-8 leading-[0.9]">
             <span className="block text-foreground/40 mb-2">I am</span>
-            <GradientText className="block text-8xl md:text-9xl">
+            <GradientText className="block text-5xl sm:text-7xl md:text-9xl">
               Yadneshwar
             </GradientText>
             <span className="text-foreground">Thorat</span>
